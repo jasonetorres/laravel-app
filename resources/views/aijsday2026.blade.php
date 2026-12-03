@@ -1,69 +1,25 @@
-<!DOCTYPE html>
-<html lang="en" class="dark" data-theme="dark">
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Channel 13 Went Live on Friday the 13th. Of Course It Did.</title>
-    <meta name="description" content="A retro on hosting AI.js Day 2026 live from the JetBrains Amsterdam office.">
-    <meta name="author" content="Jason Torres">
-    <link rel="canonical" href="{{ url('/aijsday2026') }}">
-    <meta property="og:type" content="article">
-    <meta property="og:site_name" content="Jason Torres">
-    <meta property="og:title" content="Channel 13 Went Live on Friday the 13th. Of Course It Did.">
-    <meta property="og:description" content="A retro on hosting AI.js Day 2026 live from the JetBrains Amsterdam office.">
-    <meta property="og:url" content="{{ url('/aijsday2026') }}">
-    <meta property="og:image" content="{{ url('/images/aijs-day-2026/maxresdefault.jpg') }}">
-    <meta property="og:image:alt" content="Jason Torres on a television screen beside the AI.js Day 2026 title, marked live">
-    <meta property="article:published_time" content="2026-12-03">
-    <meta property="article:author" content="Jason Torres">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Channel 13 Went Live on Friday the 13th. Of Course It Did.">
-    <meta name="twitter:description" content="A retro on hosting AI.js Day 2026 live from the JetBrains Amsterdam office.">
-    <meta name="twitter:image" content="{{ url('/images/aijs-day-2026/maxresdefault.jpg') }}">
-    <meta name="twitter:image:alt" content="Jason Torres on a television screen beside the AI.js Day 2026 title, marked live">
-    @include('partials.fonts')
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
-</head>
-<body class="antialiased bg-[#050505] text-gray-300 font-sans min-h-screen selection:bg-indigo-500 selection:text-white">
+@extends('layouts.article', [
+    'title' => 'Channel 13 Went Live on Friday the 13th. Of Course It Did.',
+    'description' => 'A retro on hosting AI.js Day 2026 live from the JetBrains Amsterdam office.',
+    'canonical' => '/aijsday2026',
+    'date' => '2026-12-03',
+    'dateLabel' => 'December 3, 2026',
+    'image' => '/images/aijs-day-2026/maxresdefault.jpg',
+    'imageAlt' => 'Jason Torres on a television screen beside the AI.js Day 2026 title, marked live',
+])
 
-<main class="max-w-3xl mx-auto px-6 py-20">
-    <a
-        href="/"
-        class="group inline-flex items-center text-sm font-medium text-gray-500 hover:text-indigo-400 transition-colors mb-16"
-    >
-        <svg
-            class="w-4 h-4 mr-2 transform group-hover:-translate-x-1 transition-transform"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-        >
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-        </svg>
-        Back to Home
-    </a>
-
-    <article>
-        <header class="mb-16">
-            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-4 tracking-tight leading-tight">
-                Channel 13 Went Live on Friday the 13th. Of Course It Did.
-            </h1>
-
-            <p class="text-sm text-gray-500 mb-8">
-                Jason Torres
-                <span aria-hidden="true"> · </span>
-                <time datetime="2026-12-03">December 3, 2026</time>
-            </p>
-
-            <img
+@section('hero')
+    <img
                 src="/images/aijs-day-2026/maxresdefault.jpg"
                 alt="Jason Torres on a television screen beside the AI.js Day 2026 title, marked live"
                 width="1280"
                 height="720"
                 class="max-w-full rounded-xl shadow-2xl mb-12 mx-auto border border-white/10"
             />
-        </header>
+@endsection
 
-        <div class="space-y-20">
+@section('content')
+<div class="space-y-20">
             <section>
                 <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b border-gray-800 pb-3">
                     The pitch
@@ -331,12 +287,4 @@
                 </p>
             </section>
         </div>
-
-        <div class="mt-24 pt-12 border-t border-gray-800 text-center">
-            <p class="text-gray-600 text-sm">Jason Torres &copy; {{ date('Y') }}. All rights reserved.</p>
-        </div>
-    </article>
-</main>
-
-</body>
-</html>
+@endsection

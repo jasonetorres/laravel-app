@@ -41,6 +41,15 @@ class ExampleTest extends TestCase
         $html = $response->getContent();
         $this->assertLessThan(strpos($html, '/flowercityai2026'), strpos($html, '/aijsday2026'));
         $response->assertSee('/tutorial');
+        $response->assertSee('Jan 5, 2026');
+        $response->assertSee('Dec 9, 2025');
+        $response->assertSee('Nov 23, 2025');
+        $writing = $response->getContent();
+        $this->assertLessThan(strpos($writing, 'Jan 5, 2026'), strpos($writing, 'Feb 10, 2026'));
+        $this->assertLessThan(strpos($writing, 'Dec 22, 2025'), strpos($writing, 'Jan 5, 2026'));
+        $this->assertLessThan(strpos($writing, 'Dec 9, 2025'), strpos($writing, 'Dec 22, 2025'));
+        $this->assertLessThan(strpos($writing, 'Nov 23, 2025'), strpos($writing, 'Dec 9, 2025'));
+        $this->assertLessThan(strpos($writing, 'Oct 1, 2025'), strpos($writing, 'Nov 23, 2025'));
         $response->assertSee('https://film2code.vercel.app');
         $response->assertSee('https://thejasontorres.com/');
         $response->assertSee('https://lookatmyboyjason.com/');
@@ -191,5 +200,35 @@ class ExampleTest extends TestCase
             strpos($html, 'youtube-nocookie.com/embed/HF9044iI1XQ')
         );
         $this->assertFileExists(public_path('images/aijs-day-2026/maxresdefault.jpg'));
+    }
+
+    public function test_pages_share_the_article_layout_and_jetbrains_mono(): void
+    {
+        $routes = ['/', '/aiblog', '/2025blog', '/fullcircle', '/santatracker', '/tutorial', '/flowercityai2026', '/aijsday2026'];
+
+        foreach ($routes as $route) {
+            $response = $this->get($route);
+
+            $response->assertOk();
+            $response->assertSee('jetbrains-mono', false);
+            $response->assertDontSee('cdn.tailwindcss.com', false);
+            $response->assertDontSee('fonts.googleapis.com', false);
+            $response->assertDontSee('ui-sans-serif', false);
+            $response->assertDontSee('system-ui', false);
+            $response->assertDontSee('Fraunces', false);
+        }
+
+        foreach (['/aiblog', '/2025blog', '/fullcircle', '/santatracker', '/tutorial', '/flowercityai2026', '/aijsday2026'] as $route) {
+            $this->get($route)->assertSee('data-theme="dark"', false)->assertSee('Back to Home', false);
+        }
+
+        $this->get('/aiblog')->assertSee('December 9, 2025', false)->assertSee('datetime="2025-12-09"', false);
+        $this->get('/2025blog')->assertSee('January 5, 2026', false)->assertSee('datetime="2026-01-05"', false);
+        $this->get('/tutorial')->assertSee('November 23, 2025', false)->assertSee('datetime="2025-11-23"', false);
+
+        $missing = $this->get('/not-a-real-page');
+        $missing->assertNotFound();
+        $missing->assertSee('JetBrains Mono', false);
+        $missing->assertSee('Back to Home', false);
     }
 }

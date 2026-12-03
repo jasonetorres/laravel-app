@@ -7,10 +7,12 @@
                 <title><xsl:value-of select="/rss/channel/title"/> - RSS Feed</title>
                 <meta charset="utf-8"/>
                 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+                <link rel="preconnect" href="https://fonts.bunny.net"/>
+                <link href="https://fonts.bunny.net/css?family=jetbrains-mono:400,500,600,700&amp;display=swap" rel="stylesheet"/>
                 <style>
                     /* Minimal Dark Mode Styles to match your site */
                     body {
-                    font-family: system-ui, -apple-system, sans-serif;
+                    font-family: 'JetBrains Mono', monospace;
                     background-color: #050505;
                     color: #d1d5db; /* gray-300 */
                     line-height: 1.6;

@@ -1,51 +1,28 @@
-<!DOCTYPE html>
-<html lang="en" class="dark">
-<head>
-    <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>From Film Sets to Tech Communities: My Debut Year | Jason Torres</title>
-    @include('partials.fonts')
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>body.font-sans { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
-</head>
-<body
-    class="antialiased bg-[#050505] text-gray-300 font-sans min-h-screen selection:bg-indigo-500 selection:text-white">
+@extends('layouts.article', [
+    'title' => 'From Film Sets to Tech Communities: My Debut Year',
+    'description' => 'People say a long career in film prepares you for a lot...',
+    'canonical' => '/2025blog',
+    'date' => '2026-01-05',
+    'dateLabel' => 'January 5, 2026',
+    'image' => 'https://i.postimg.cc/K8PMHpxx/IMG-5252.jpg',
+    'imageAlt' => 'Jason Torres on Stage',
+])
 
-<main class="max-w-3xl mx-auto px-6 py-20">
-    <a
-        href="/"
-        class="group inline-flex items-center text-sm font-medium text-gray-500 hover:text-indigo-400 transition-colors mb-16"
-    >
-        <svg
-            class="w-4 h-4 mr-2 transform group-hover:-translate-x-1 transition-transform"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-        >
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
-        </svg>
-        Back to Home
-    </a>
-
-    <article>
-        <header class="mb-16">
-            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-8 tracking-tight leading-tight">
-                From Film Sets to Tech Communities: My Debut Year
-            </h1>
-
-            <img
+@section('hero')
+    <img
                 src="https://i.postimg.cc/K8PMHpxx/IMG-5252.jpg"
                 alt="Jason Torres on Stage"
                 class="max-w-full rounded-xl shadow-2xl mb-12 mx-auto border border-white/10"
             />
+@endsection
 
-            <p class="text-xl text-gray-400 leading-relaxed max-w-2xl border-l-4 border-indigo-500 pl-4 italic">
+@section('content')
+<p class="text-xl text-gray-400 leading-relaxed max-w-2xl border-l-4 border-indigo-500 pl-4 italic">
                 They say a fifteen-year career in the film industry prepares you for a lot of things—lighting,
                 storytelling, the controlled chaos of a live set. But nothing could have prepared me for 2025.
             </p>
-        </header>
 
-        <div class="space-y-20">
+<div class="space-y-20">
             <section>
                 <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b border-gray-800 pb-3">
                     The 24-Hour Window: A Reflection on Time ⏰
@@ -262,17 +239,4 @@ HUMAN_HEART: 100000_beats_pumping_life;</code></pre>
                 <p class="text-white font-bold text-xl">Happy New Year.</p>
             </section>
         </div>
-
-        <div class="mt-24 pt-12 border-t border-gray-800 text-center">
-            <p class="text-gray-600 text-sm">Jason Torres &copy; <span id="year"></span>. All rights reserved.</p>
-        </div>
-
-    </article>
-</main>
-
-<script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-</script>
-
-</body>
-</html>
+@endsection
