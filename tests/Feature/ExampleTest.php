@@ -192,4 +192,30 @@ class ExampleTest extends TestCase
         );
         $this->assertFileExists(public_path('images/aijs-day-2026/maxresdefault.jpg'));
     }
+
+    public function test_pages_share_the_article_layout_and_jetbrains_mono(): void
+    {
+        $routes = ['/', '/aiblog', '/2025blog', '/fullcircle', '/santatracker', '/tutorial', '/flowercityai2026', '/aijsday2026'];
+
+        foreach ($routes as $route) {
+            $response = $this->get($route);
+
+            $response->assertOk();
+            $response->assertSee('jetbrains-mono', false);
+            $response->assertDontSee('cdn.tailwindcss.com', false);
+            $response->assertDontSee('fonts.googleapis.com', false);
+            $response->assertDontSee('ui-sans-serif', false);
+            $response->assertDontSee('system-ui', false);
+            $response->assertDontSee('Fraunces', false);
+        }
+
+        foreach (['/aiblog', '/2025blog', '/fullcircle', '/santatracker', '/tutorial', '/flowercityai2026', '/aijsday2026'] as $route) {
+            $this->get($route)->assertSee('data-theme="dark"', false)->assertSee('Back to Home', false);
+        }
+
+        $missing = $this->get('/not-a-real-page');
+        $missing->assertNotFound();
+        $missing->assertSee('JetBrains Mono', false);
+        $missing->assertSee('Back to Home', false);
+    }
 }

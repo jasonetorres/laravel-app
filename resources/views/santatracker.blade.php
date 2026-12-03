@@ -1,49 +1,27 @@
-<!DOCTYPE html>
-<html lang="en" class="dark">
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Resurrecting the Magic: Building an AI-Powered Santa Tracker | Jason Torres</title>
-    @include('partials.fonts')
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>body.font-sans { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
-</head>
-<body class="antialiased bg-[#050505] text-gray-300 font-sans min-h-screen selection:bg-indigo-500 selection:text-white">
+@extends('layouts.article', [
+    'title' => 'Resurrecting the Magic: Building an AI-Powered Santa Tracker',
+    'description' => 'Resurrecting a family tradition with an 8-bit Santa Tracker powered by real-time AI voice orchestration.',
+    'canonical' => '/santatracker',
+    'date' => '2025-12-22',
+    'dateLabel' => 'December 22, 2025',
+    'image' => 'https://i.postimg.cc/prMLTxJ4/Screenshot-2025-12-22-at-12-42-42-PM.png',
+    'imageAlt' => 'FindSanta.app Interface',
+])
 
-<main class="max-w-3xl mx-auto px-6 py-20">
-    <a
-        href="/"
-        class="group inline-flex items-center text-sm font-medium text-gray-500 hover:text-indigo-400 transition-colors mb-16"
-    >
-        <svg
-            class="w-4 h-4 mr-2 transform group-hover:-translate-x-1 transition-transform"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-        >
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-        </svg>
-        Back to Home
-    </a>
-
-    <article>
-        <header class="mb-16">
-            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-8 tracking-tight leading-tight">
-                Resurrecting the Magic: Building an AI-Powered Santa Tracker
-            </h1>
-
-            <img
+@section('hero')
+    <img
                 src="https://i.postimg.cc/prMLTxJ4/Screenshot-2025-12-22-at-12-42-42-PM.png"
                 alt="FindSanta.app Interface"
                 class="max-w-full rounded-xl shadow-2xl mb-12 mx-auto border border-white/10"
             />
+@endsection
 
-            <p class="text-xl text-gray-400 leading-relaxed max-w-2xl border-l-4 border-indigo-500 pl-4 italic">
+@section('content')
+<p class="text-xl text-gray-400 leading-relaxed max-w-2xl border-l-4 border-indigo-500 pl-4 italic">
                 When Google sunsetted their beloved Santa Tracker, they didn't just turn off an app—they interrupted a family tradition. My son <strong class="text-gray-100">Jack</strong> and I decided we weren't going to let that happen.
             </p>
-        </header>
 
-        <div class="space-y-20">
+<div class="space-y-20">
             <section>
                 <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b border-gray-800 pb-3">
                     The Origin: From Streamathon to Tradition 🎄
@@ -185,13 +163,4 @@ useEffect(() => {
                 </p>
             </section>
         </div>
-
-        <div class="mt-24 pt-12 border-t border-gray-800 text-center">
-            <p class="text-gray-600 text-sm">Jason Torres &copy; 2025. All rights reserved.</p>
-        </div>
-
-    </article>
-</main>
-
-</body>
-</html>
+@endsection

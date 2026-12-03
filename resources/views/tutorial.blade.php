@@ -1,13 +1,11 @@
-<!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="dark">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>How to Build This Portfolio | Jason Torres</title>
-    @include('partials.fonts')
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+@extends('layouts.article', [
+    'title' => 'Building a "Headless" Portfolio in Laravel',
+    'description' => 'A look under the hood of this site using Laravel, Tailwind, and a minimal design philosophy.',
+    'canonical' => '/tutorial',
+])
 
-    <style>
+@push('head')
+<style>
         /* Custom Scrollbar */
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: #050505; }
@@ -24,25 +22,10 @@
         .keyword { color: #facc15; } /* Yellow */
         .tag { color: #f87171; } /* Red */
     </style>
-</head>
-<body class="antialiased bg-[#050505] text-gray-300 font-sans min-h-screen selection:bg-indigo-500 selection:text-white">
+@endpush
 
-<main class="max-w-4xl mx-auto px-6 py-20">
-
-    <a href="/" class="group inline-flex items-center text-sm font-medium text-gray-500 hover:text-indigo-400 transition-colors mb-16">
-        <svg class="w-4 h-4 mr-2 transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-        </svg>
-        Back to Home
-    </a>
-
-    <article class="tutorial-content">
-        <header class="mb-16">
-            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-8 tracking-tight leading-tight">
-                Building a "Headless" Portfolio in Laravel
-            </h1>
-
-            <div class="bg-[#111] border-l-4 border-indigo-500 p-6 rounded-r-xl">
+@section('content')
+<div class="bg-[#111] border-l-4 border-indigo-500 p-6 rounded-r-xl">
                 <h3 class="text-lg font-bold text-white mb-2">The Mission</h3>
                 <p class="text-gray-400 leading-relaxed mb-4">
                     I needed a <strong>one-stop shop</strong>. My content was scattered—blogs on Hashnode, talks on YouTube, code on GitHub. I wanted to own the experience without losing the benefits of those platforms.
@@ -51,9 +34,8 @@
                     Most importantly, I wanted to build it in <strong>Laravel</strong>—the ecosystem I love—and deploy it to the new <strong>Laravel Cloud</strong>.
                 </p>
             </div>
-        </header>
 
-        <div class="space-y-24">
+<div class="space-y-24">
 
             <section>
                 <div class="flex items-center mb-6">
@@ -257,14 +239,9 @@ if ($apiKey && $channelId) {
             </section>
 
         </div>
+@endsection
 
-        <div class="mt-24 pt-12 border-t border-gray-800 text-center">
-            <p class="text-gray-600 text-sm">Jason Torres &copy; {{ date('Y') }}.</p>
-        </div>
-
-    </article>
-</main>
-
+@push('scripts')
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Select all <pre> tags inside the tutorial content
@@ -304,6 +281,4 @@ if ($apiKey && $channelId) {
         });
     });
 </script>
-
-</body>
-</html>
+@endpush

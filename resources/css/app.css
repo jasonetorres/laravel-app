@@ -6,8 +6,8 @@
 @source '../**/*.js';
 
 @theme {
-    --font-sans: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --font-sans: 'JetBrains Mono', monospace;
+    --font-mono: 'JetBrains Mono', monospace;
     --color-ink: #08090c;
     --color-fg: #f7f7f8;
     --color-mist: #d5d6de;
@@ -58,6 +58,20 @@
     --wash-a: rgba(246, 196, 83, 0.14);
     --wash-b: rgba(150, 176, 255, 0.08);
     --portrait-glow: rgba(246, 196, 83, 0.18);
+}
+
+html {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+article img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 36rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 body {

@@ -1,67 +1,25 @@
-<!DOCTYPE html>
-<html lang="en" class="dark" data-theme="dark">
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Flower City AI 2026: The Agents Are Waiting on Us</title>
-    <meta name="description" content="I went to Flower City AI again this year. Same theater, same coffee, same crowd of people who are just curious about where this is all going.">
-    <meta name="author" content="Jason Torres">
-    <link rel="canonical" href="{{ url('/flowercityai2026') }}">
-    <meta property="og:type" content="article">
-    <meta property="og:site_name" content="Jason Torres">
-    <meta property="og:title" content="Flower City AI 2026: The Agents Are Waiting on Us">
-    <meta property="og:description" content="I went to Flower City AI again this year. Same theater, same coffee, same crowd of people who are just curious about where this is all going.">
-    <meta property="og:url" content="{{ url('/flowercityai2026') }}">
-    <meta property="og:image" content="{{ url('/images/flower-city-ai-2026/01-hero-little-theatre-marquee.jpg') }}">
-    <meta property="og:image:alt" content="The Little Theatre marquee in Rochester reading Flower City AI">
-    <meta property="article:published_time" content="2026-12-03">
-    <meta property="article:author" content="Jason Torres">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Flower City AI 2026: The Agents Are Waiting on Us">
-    <meta name="twitter:description" content="I went to Flower City AI again this year. Same theater, same coffee, same crowd of people who are just curious about where this is all going.">
-    <meta name="twitter:image" content="{{ url('/images/flower-city-ai-2026/01-hero-little-theatre-marquee.jpg') }}">
-    <meta name="twitter:image:alt" content="The Little Theatre marquee in Rochester reading Flower City AI">
-    @include('partials.fonts')
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
-</head>
-<body class="antialiased bg-[#050505] text-gray-300 font-sans min-h-screen selection:bg-indigo-500 selection:text-white">
+@extends('layouts.article', [
+    'title' => 'Flower City AI 2026: The Agents Are Waiting on Us',
+    'description' => 'I went to Flower City AI again this year. Same theater, same coffee, same crowd of people who are just curious about where this is all going.',
+    'canonical' => '/flowercityai2026',
+    'date' => '2026-12-03',
+    'dateLabel' => 'December 3, 2026',
+    'image' => '/images/flower-city-ai-2026/01-hero-little-theatre-marquee.jpg',
+    'imageAlt' => 'The Little Theatre marquee in Rochester reading Flower City AI',
+])
 
-<main class="max-w-3xl mx-auto px-6 py-20">
-    <a
-        href="/"
-        class="group inline-flex items-center text-sm font-medium text-gray-500 hover:text-indigo-400 transition-colors mb-16"
-    >
-        <svg
-            class="w-4 h-4 mr-2 transform group-hover:-translate-x-1 transition-transform"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-        >
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-        </svg>
-        Back to Home
-    </a>
-
-    <article>
-        <header class="mb-16">
-            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-4 tracking-tight leading-tight">
-                Flower City AI 2026: The Agents Are Waiting on Us
-            </h1>
-
-            <p class="text-sm text-gray-500 mb-8">
-                Jason Torres
-                <span aria-hidden="true"> · </span>
-                <time datetime="2026-12-03">December 3, 2026</time>
-            </p>
-
-            <img
+@section('hero')
+    <img
                 src="/images/flower-city-ai-2026/01-hero-little-theatre-marquee.jpg"
                 alt="The Little Theatre marquee in Rochester reading Flower City AI"
                 width="1200"
                 height="1600"
                 class="max-w-full rounded-xl shadow-2xl mb-12 mx-auto border border-white/10"
             />
-            <p class="mb-8 text-gray-400 leading-relaxed">
+@endsection
+
+@section('content')
+<p class="mb-8 text-gray-400 leading-relaxed">
                 I went to Flower City AI again this year. Same theater, same coffee, same crowd of people who are just curious about where this is all going. Last year I <a href="{{ url('/aiblog') }}" class="text-indigo-400 hover:text-indigo-300">wrote about</a> how it felt like a conference that wasn't selling anything. That held up. Nobody was pitching me a product.
             </p>
             <p class="mb-8 text-gray-400 leading-relaxed">
@@ -70,9 +28,8 @@
             <p class="mb-8 text-gray-400 leading-relaxed">
                 This is what I wrote down.
             </p>
-        </header>
 
-        <div class="space-y-20">
+<div class="space-y-20">
             <section>
                 <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b border-gray-800 pb-3">
                     1. The keynote
@@ -407,12 +364,4 @@
                 </p>
             </section>
         </div>
-
-        <div class="mt-24 pt-12 border-t border-gray-800 text-center">
-            <p class="text-gray-600 text-sm">Jason Torres &copy; {{ date('Y') }}. All rights reserved.</p>
-        </div>
-    </article>
-</main>
-
-</body>
-</html>
+@endsection

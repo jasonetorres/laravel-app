@@ -1,13 +1,15 @@
-<!DOCTYPE html>
-<html lang="en" class="dark">
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>The Architecture of a Year: Why I Built FullCircle</title>
-    @include('partials.fonts')
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+@extends('layouts.article', [
+    'title' => 'The Architecture of a Year: Why We Can’t Afford to Waste Time',
+    'description' => 'Time is our only non-renewable resource. I realized that.....',
+    'canonical' => '/fullcircle',
+    'date' => '2026-02-10',
+    'dateLabel' => 'February 10, 2026',
+    'image' => 'https://i.postimg.cc/5ym7WrY6/fullcirclethumb.png',
+    'imageAlt' => 'FullCircle Application Interface',
+])
 
-    <style>
+@push('head')
+<style>
         /* Custom Scrollbar */
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: #050505; }
@@ -24,43 +26,22 @@
         .keyword { color: #facc15; } /* Yellow */
         .tag { color: #f87171; } /* Red */
     </style>
-</head>
-<body class="antialiased bg-[#050505] text-gray-300 font-sans min-h-screen selection:bg-indigo-500 selection:text-white">
+@endpush
 
-<main class="max-w-3xl mx-auto px-6 py-20">
-    <a
-        href="/"
-        class="group inline-flex items-center text-sm font-medium text-gray-500 hover:text-indigo-400 transition-colors mb-16"
-    >
-        <svg
-            class="w-4 h-4 mr-2 transform group-hover:-translate-x-1 transition-transform"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-        >
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-        </svg>
-        Back to Home
-    </a>
-
-    <article>
-        <header class="mb-16">
-            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-8 tracking-tight leading-tight">
-                The Architecture of a Year: Why We Can’t Afford to Waste Time
-            </h1>
-
-            <img
+@section('hero')
+    <img
                 src="https://i.postimg.cc/5ym7WrY6/fullcirclethumb.png"
                 alt="FullCircle Application Interface"
                 class="max-w-full rounded-xl shadow-2xl mb-12 mx-auto border border-white/10"
             />
+@endsection
 
-            <p class="text-xl text-gray-400 leading-relaxed max-w-2xl border-l-4 border-indigo-500 pl-4 italic">
+@section('content')
+<p class="text-xl text-gray-400 leading-relaxed max-w-2xl border-l-4 border-indigo-500 pl-4 italic">
                 Time is our only non-renewable resource. I realized that <strong class="text-gray-100">forgetting how you spent your time is a form of wasting it.</strong> FullCircle was built to capture momentum, personally and professionally.
             </p>
-        </header>
 
-        <div class="space-y-20">
+<div class="space-y-20">
             <section>
                 <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b border-gray-800 pb-3">
                     1. Capturing Momentum 🚀
@@ -236,12 +217,4 @@ ORDER BY event_date DESC, created_at DESC;</code></pre>
                 </p>
             </section>
         </div>
-
-        <div class="mt-24 pt-12 border-t border-gray-800 text-center">
-            <p class="text-gray-600 text-sm">Jason Torres &copy; 2026. All rights reserved.</p>
-        </div>
-    </article>
-</main>
-
-</body>
-</html>
+@endsection
