@@ -2,6 +2,8 @@
     'title' => 'The Tech Conference That Wasn\'t Selling Anything: My Key Takeaways from Flower City AI',
     'description' => 'Reflections on community over commerce and why the best events feel less like sales pitches.',
     'canonical' => '/aiblog',
+    'date' => '2025-12-09',
+    'dateLabel' => 'December 9, 2025',
     'image' => 'https://i.postimg.cc/nhj33nm7/IMG-7753.jpg',
     'imageAlt' => 'Flower City AI conference banner',
 ])

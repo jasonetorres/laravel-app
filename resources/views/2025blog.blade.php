@@ -2,6 +2,8 @@
     'title' => 'From Film Sets to Tech Communities: My Debut Year',
     'description' => 'People say a long career in film prepares you for a lot...',
     'canonical' => '/2025blog',
+    'date' => '2026-01-05',
+    'dateLabel' => 'January 5, 2026',
     'image' => 'https://i.postimg.cc/K8PMHpxx/IMG-5252.jpg',
     'imageAlt' => 'Jason Torres on Stage',
 ])

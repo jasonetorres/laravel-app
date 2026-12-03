@@ -181,6 +181,8 @@ return [
             'href' => '/2025blog',
             'source' => 'Essay',
             'summary' => 'People say a long career in film prepares you for a lot...',
+            'date' => '2026-01-05',
+            'date_label' => 'Jan 5, 2026',
         ],
         [
             'title' => 'Building Holiday Magic with AI: The 2025 Santa Tracker',
@@ -195,12 +197,16 @@ return [
             'href' => '/aiblog',
             'source' => 'Essay',
             'summary' => 'Reflections on community over commerce and why the best events feel less like sales pitches.',
+            'date' => '2025-12-09',
+            'date_label' => 'Dec 9, 2025',
         ],
         [
             'title' => 'How I built this portfolio',
             'href' => '/tutorial',
             'source' => 'Essay',
             'summary' => 'A look under the hood of this site using Laravel, Tailwind, and a minimal design philosophy.',
+            'date' => '2025-11-23',
+            'date_label' => 'Nov 23, 2025',
         ],
         [
             'title' => 'Robot Overlord Approved Resumes in 2025!',

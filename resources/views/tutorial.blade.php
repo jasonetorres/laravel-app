@@ -2,6 +2,8 @@
     'title' => 'Building a "Headless" Portfolio in Laravel',
     'description' => 'A look under the hood of this site using Laravel, Tailwind, and a minimal design philosophy.',
     'canonical' => '/tutorial',
+    'date' => '2025-11-23',
+    'dateLabel' => 'November 23, 2025',
 ])
 
 @push('head')
