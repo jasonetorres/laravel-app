@@ -138,6 +138,14 @@ return [
 
     'writing' => [
         [
+            'title' => 'Channel 13 Went Live on Friday the 13th. Of Course It Did.',
+            'href' => '/aijsday2026',
+            'source' => 'Essay',
+            'summary' => 'A retro on hosting AI.js Day 2026 live from the JetBrains Amsterdam office.',
+            'date' => '2026-12-03',
+            'date_label' => 'Dec 3, 2026',
+        ],
+        [
             'title' => 'Flower City AI 2026: The Agents Are Waiting on Us',
             'href' => '/flowercityai2026',
             'source' => 'Essay',

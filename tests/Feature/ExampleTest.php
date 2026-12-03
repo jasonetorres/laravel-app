@@ -35,7 +35,11 @@ class ExampleTest extends TestCase
         $response->assertSee('/santatracker');
         $response->assertSee('/aiblog');
         $response->assertSee('/flowercityai2026');
+        $response->assertSee('/aijsday2026');
+        $response->assertSee('Channel 13 Went Live on Friday the 13th. Of Course It Did.');
         $response->assertSee('Flower City AI 2026: The Agents Are Waiting on Us');
+        $html = $response->getContent();
+        $this->assertLessThan(strpos($html, '/flowercityai2026'), strpos($html, '/aijsday2026'));
         $response->assertSee('/tutorial');
         $response->assertSee('https://film2code.vercel.app');
         $response->assertSee('https://thejasontorres.com/');
@@ -53,8 +57,12 @@ class ExampleTest extends TestCase
 
         $response->assertOk();
         $response->assertSee('DevEco 2025');
+        $response->assertSee('Channel 13 Went Live on Friday the 13th. Of Course It Did.');
+        $response->assertSee('/aijsday2026');
         $response->assertSee('Flower City AI 2026: The Agents Are Waiting on Us');
         $response->assertSee('/flowercityai2026');
+        $html = $response->getContent();
+        $this->assertLessThan(strpos($html, '/flowercityai2026'), strpos($html, '/aijsday2026'));
         $response->assertSee('https://film2code.vercel.app');
         $response->assertDontSee('beehiiv');
     }
@@ -122,5 +130,39 @@ class ExampleTest extends TestCase
             $response->assertSee('src="'.$src.'"', false);
             $this->assertFileExists(public_path('images/flower-city-ai-2026/'.$photo));
         }
+    }
+
+    public function test_aijs_day_2026_post_renders(): void
+    {
+        $response = $this->get('/aijsday2026');
+
+        $response->assertOk();
+        $response->assertSee('Channel 13 Went Live on Friday the 13th. Of Course It Did.', false);
+        $response->assertSee('A retro on hosting AI.js Day 2026 live from the JetBrains Amsterdam office.', false);
+        $response->assertSee('December 3, 2026', false);
+        $response->assertSee('Jason Torres', false);
+        $response->assertSee('datetime="2026-12-03"', false);
+        $response->assertSee('data-theme="dark"', false);
+        $response->assertSee('jetbrains-mono', false);
+        $response->assertSee('The pitch', false);
+        $response->assertSee('What I\'d change', false);
+        $response->assertSee('https://www.youtube.com/watch?v=HF9044iI1XQ', false);
+        $response->assertSee('https://www.youtube-nocookie.com/embed/HF9044iI1XQ', false);
+        $response->assertDontSee('youtube.com/embed/', false);
+        $response->assertDontSee('Fraunces', false);
+
+        $hero = url('/images/aijs-day-2026/maxresdefault.jpg');
+        $response->assertSee('property="og:image" content="'.$hero.'"', false);
+        $response->assertSee('name="twitter:image" content="'.$hero.'"', false);
+        $response->assertSee('src="/images/aijs-day-2026/maxresdefault.jpg"', false);
+
+        $html = $response->getContent();
+        $this->assertSame(1, substr_count($html, '<img'));
+        $this->assertSame(1, substr_count($html, '<iframe'));
+        $this->assertLessThan(
+            strpos($html, 'The recording is up on YouTube'),
+            strpos($html, 'youtube-nocookie.com/embed/HF9044iI1XQ')
+        );
+        $this->assertFileExists(public_path('images/aijs-day-2026/maxresdefault.jpg'));
     }
 }
