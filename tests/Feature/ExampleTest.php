@@ -70,24 +70,57 @@ class ExampleTest extends TestCase
         $response->assertSee('datetime="2026-12-03"', false);
         $response->assertSee('/aiblog', false);
         $response->assertSee('wrote about', false);
-        $response->assertSee('/images/02-brian-title.jpg', false);
         $response->assertSee('Brian O\'Keefe at the podium in front of his title slide, The missing layer in your AI stack, Neo4j', false);
-        $response->assertSee('property="og:image"', false);
+        $response->assertSee('The Little Theatre marquee in Rochester reading Flower City AI', false);
+        $response->assertSee('He was honest about the pitfalls too', false);
+        $response->assertSee('the more we automate, the more experts we need', false);
+        $response->assertSee('Cheaper work doesn\'t replace experts', false);
         $response->assertSee('property="og:title"', false);
         $response->assertSee('name="author"', false);
         $response->assertSee('article:published_time', false);
         $response->assertSee('data-theme="dark"', false);
         $response->assertSee('jetbrains-mono', false);
-        $response->assertSee('photos/01-hero-little-theatre-marquee.jpg', false);
-        $response->assertSee('photos/03a-brian-report-to-graph.jpg', false);
-        $response->assertSee('photos/17-closing-thank-you-sponsors.jpg', false);
         $response->assertDontSee('[PHOTO:', false);
         $response->assertDontSee('[HERO PHOTO:', false);
-        $response->assertDontSee('src="photos/', false);
+        $response->assertDontSee('<!-- PHOTO:', false);
+        $response->assertDontSee('/images/02-brian-title.jpg', false);
         $response->assertDontSee('Fraunces', false);
 
+        $hero = url('/images/flower-city-ai-2026/01-hero-little-theatre-marquee.jpg');
+        $response->assertSee('property="og:image" content="'.$hero.'"', false);
+        $response->assertSee('name="twitter:image" content="'.$hero.'"', false);
+
         $html = $response->getContent();
-        $this->assertSame(2, substr_count($html, '<img'));
-        $this->assertSame(2, substr_count($html, 'src="/images/02-brian-title.jpg"'));
+        $this->assertSame(21, substr_count($html, '<img'));
+
+        $photos = [
+            '01-hero-little-theatre-marquee.jpg',
+            '02-brian-title.jpg',
+            '03a-brian-report-to-graph.jpg',
+            '03b-brian-how-to-start-four-stages.jpg',
+            '03c-brian-pitfalls-to-avoid.jpg',
+            '04-elina-agents-wait-for-us.jpg',
+            '05-elina-human-in-the-loop.jpg',
+            '06-elina-govern-blast-radius.jpg',
+            '07-elina-saved-time.jpg',
+            '08-elina-you-need-tell-your-neighbor.jpg',
+            '09-kseniya-spectrum-operator-editor-director.jpg',
+            '10-kseniya-sort-the-task.jpg',
+            '11-kseniya-dont-bolt-ai-on.jpg',
+            '12-kseniya-ai-enablement-5-steps.jpg',
+            '12a-kseniya-more-automation-more-experts.jpg',
+            '12b-kseniya-what-it-looks-like-in-media.jpg',
+            '13-kseniya-ai-is-a-lever.jpg',
+            '14-tim-sim-agent-architecture.jpg',
+            '15-tim-scientific-simulation-challenges.jpg',
+            '16-tim-system-prompting-lessons.jpg',
+            '17-closing-thank-you-sponsors.jpg',
+        ];
+
+        foreach ($photos as $photo) {
+            $src = '/images/flower-city-ai-2026/'.$photo;
+            $response->assertSee('src="'.$src.'"', false);
+            $this->assertFileExists(public_path('images/flower-city-ai-2026/'.$photo));
+        }
     }
 }
