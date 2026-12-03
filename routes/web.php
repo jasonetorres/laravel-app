@@ -41,6 +41,10 @@ Route::get('/flowercityai2026', function () {
     return view('flowercityai2026');
 });
 
+Route::get('/aijsday2026', function () {
+    return view('aijsday2026');
+});
+
 Route::get('/fullcircle', function () {
     return view('fullcircle');
 });
