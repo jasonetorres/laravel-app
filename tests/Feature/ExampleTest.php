@@ -157,7 +157,7 @@ class ExampleTest extends TestCase
         $response->assertSee('src="/images/aijs-day-2026/maxresdefault.jpg"', false);
 
         $html = $response->getContent();
-        $this->assertSame(6, substr_count($html, '<img'));
+        $this->assertSame(7, substr_count($html, '<img'));
         $this->assertSame(1, substr_count($html, '<iframe'));
         $this->assertSame(1, substr_count($html, 'property="og:image"'));
         $this->assertStringNotContainsString('01-studio-lights-on-air.jpg', substr($html, 0, strpos($html, 'property="og:image"') + 80));
@@ -168,6 +168,7 @@ class ExampleTest extends TestCase
             '03-mister-torres-on-set.jpg' => 'Mister Torres in a red cardigan and gray wig on the Channel 13 set',
             '04-camera-monitor-mister-torres.jpg' => 'Mister Torres framed on a camera monitor, ON AIR sign glowing',
             '05-jason-at-the-desk.jpg' => 'Jason at the ON AIR desk during the broadcast',
+            '06-danny-qa-stream.jpg' => 'Jason and Danny Thompson on the AI.js Day stream during Q&amp;A, with a viewer question on screen',
         ];
 
         foreach ($setPhotos as $photo => $alt) {
@@ -179,6 +180,8 @@ class ExampleTest extends TestCase
         $this->assertLessThan(strpos($html, '01-studio-lights-on-air.jpg'), strpos($html, 'The rest of the week was a pile-up'));
         $this->assertLessThan(strpos($html, 'Thursday night, Dominique'), strpos($html, '01-studio-lights-on-air.jpg'));
         $this->assertLessThan(strpos($html, '02-switcher-13-nov.jpg'), strpos($html, 'Three minutes before we went live'));
+        $this->assertLessThan(strpos($html, '06-danny-qa-stream.jpg'), strpos($html, 'The broadcast ran from 4 to 7pm CET'));
+        $this->assertLessThan(strpos($html, 'After Kent, Mister Torres'), strpos($html, '06-danny-qa-stream.jpg'));
         $this->assertLessThan(strpos($html, '03-mister-torres-on-set.jpg'), strpos($html, 'After Kent, Mister Torres'));
         $this->assertLessThan(strpos($html, '04-camera-monitor-mister-torres.jpg'), strpos($html, '03-mister-torres-on-set.jpg'));
         $this->assertLessThan(strpos($html, "Marina's talk went out next"), strpos($html, '04-camera-monitor-mister-torres.jpg'));

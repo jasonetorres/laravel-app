@@ -163,6 +163,14 @@
                     The broadcast ran from 4 to 7pm CET. Danny Thompson opened with a talk on the branches between a prompt and what actually ships, which is the polite way of saying "read your diffs." We cracked each other up during his Q&A and I'm told that moment is going in the promo clips. Kent C. Dodds did "The Last Software Engineer," which is about judgment being the skill that outlasts everything else. Halfway through his talk the studio reset on me and I thought we were off air. We weren't. My heart rate disagreed.
                 </p>
 
+                <img
+                    src="/images/aijs-day-2026/06-danny-qa-stream.jpg"
+                    alt="Jason and Danny Thompson on the AI.js Day stream during Q&amp;A, with a viewer question on screen"
+                    width="1337"
+                    height="760"
+                    class="mx-auto mb-12 max-w-full rounded-lg border border-white/10 shadow-lg"
+                />
+
                 <p class="mb-8 text-gray-400 leading-relaxed">
                     After Kent, Mister Torres made an appearance. Some of you met him at Commit Your Code or All Things Open. He has a costume. That's all I'll say.
                 </p>
