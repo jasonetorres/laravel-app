@@ -138,6 +138,14 @@ return [
 
     'writing' => [
         [
+            'title' => 'Flower City AI 2026: The Agents Are Waiting on Us',
+            'href' => '/flowercityai2026',
+            'source' => 'Essay',
+            'summary' => 'I went to Flower City AI again this year.',
+            'date' => '2026-12-03',
+            'date_label' => 'Dec 3, 2026',
+        ],
+        [
             'title' => 'The Exact Prompt to Generate Lofi Chill Tracks With Claude and Zero Dependencies',
             'href' => 'https://www.linkedin.com/pulse/exact-prompt-generate-lofi-chill-tracks-claude-zero-jason-torres-jrsoe',
             'source' => 'LinkedIn',
