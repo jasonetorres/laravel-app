@@ -36,6 +36,11 @@ Route::get('/2025blog', function () {
 Route::get('/aiblog', function () {
     return view('aiblog');
 });
+
+Route::get('/flowercityai2026', function () {
+    return view('flowercityai2026');
+});
+
 Route::get('/fullcircle', function () {
     return view('fullcircle');
 });
