@@ -111,6 +111,14 @@
                     The rest of the week was a pile-up, in a good way. Our studio had no cameras because the main ones had been stolen, so it's a good thing I packed my own gear. Kirill Malich, who runs the Motion team, sorted out a plan with us anyway so the broadcast would actually look like a broadcast. Craig, who was moderating our closing panel, got hit with a throat infection on Tuesday and could barely talk by Wednesday, so we built a backup plan where I'd host the panel too. On Thursday he felt better. That was about an hour after I'd written him out of the script. Valeriya, who produced the whole event, was out sick on Monday and still ran every speaker tech check from home.
                 </p>
 
+                <img
+                    src="/images/aijs-day-2026/01-studio-lights-on-air.jpg"
+                    alt="The Amsterdam office studio set with lights, an ON AIR sign, and Jason at the desk"
+                    width="1200"
+                    height="1600"
+                    class="mx-auto mb-12 block h-auto max-h-[36rem] w-auto max-w-full rounded-lg border border-white/10 shadow-lg"
+                />
+
                 <p class="mb-8 text-gray-400 leading-relaxed">
                     Thursday night, Dominique Rolink took me out for dinner (and drinks, as the calendar invite was very clear about). Excellent food, better company, and exactly the reset I needed before going live.
                 </p>
@@ -136,6 +144,14 @@
                 <p class="mb-8 text-gray-400 leading-relaxed">
                     Three minutes before we went live, my internet dropped. It came back in time. Buzzer beater.
                 </p>
+
+                <img
+                    src="/images/aijs-day-2026/02-switcher-13-nov.jpg"
+                    alt="The broadcast switcher showing the set on camera 2, dated 13 Nov 2026"
+                    width="1200"
+                    height="1600"
+                    class="mx-auto mb-12 block h-auto max-h-[36rem] w-auto max-w-full rounded-lg border border-white/10 shadow-lg"
+                />
             </section>
             <hr class="border-gray-800" />
             <section>
@@ -150,6 +166,23 @@
                 <p class="mb-8 text-gray-400 leading-relaxed">
                     After Kent, Mister Torres made an appearance. Some of you met him at Commit Your Code or All Things Open. He has a costume. That's all I'll say.
                 </p>
+
+                <div class="mb-12 grid grid-cols-1 items-start justify-items-center gap-4 sm:grid-cols-2">
+                    <img
+                        src="/images/aijs-day-2026/03-mister-torres-on-set.jpg"
+                        alt="Mister Torres in a red cardigan and gray wig on the Channel 13 set"
+                        width="1200"
+                        height="1600"
+                        class="h-auto max-h-[36rem] w-auto max-w-full rounded-lg border border-white/10 shadow-lg"
+                    />
+                    <img
+                        src="/images/aijs-day-2026/04-camera-monitor-mister-torres.jpg"
+                        alt="Mister Torres framed on a camera monitor, ON AIR sign glowing"
+                        width="1200"
+                        height="1600"
+                        class="h-auto max-h-[36rem] w-auto max-w-full rounded-lg border border-white/10 shadow-lg"
+                    />
+                </div>
 
                 <p class="mb-8 text-gray-400 leading-relaxed">
                     Marina's talk went out next, and she joined live for Q&A even though she was sick, which is more than anyone could ask. Then Mike did his bit, and then the panel.
@@ -166,6 +199,14 @@
                 <p class="mb-8 text-gray-400 leading-relaxed">
                     Final run time: 2:56:12. We planned three hours.
                 </p>
+
+                <img
+                    src="/images/aijs-day-2026/05-jason-at-the-desk.jpg"
+                    alt="Jason at the ON AIR desk during the broadcast"
+                    width="1200"
+                    height="1600"
+                    class="mx-auto mb-12 block h-auto max-h-[36rem] w-auto max-w-full rounded-lg border border-white/10 shadow-lg"
+                />
             </section>
             <hr class="border-gray-800" />
             <section>
