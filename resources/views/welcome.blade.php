@@ -62,7 +62,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <script type="application/ld+json">
         {!! json_encode([
-            '@context' => 'https://schema.org',
+            '@@context' => 'https://schema.org',
             '@type' => 'Person',
             'name' => $profile['name'],
             'jobTitle' => 'Developer Advocate',

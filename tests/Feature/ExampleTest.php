@@ -63,6 +63,26 @@ class ExampleTest extends TestCase
         $response->assertDontSee('All rights reserved');
     }
 
+    public function test_home_json_ld_is_valid_schema(): void
+    {
+        $response = $this->get('/');
+
+        $response->assertOk();
+        $html = $response->getContent();
+        $response->assertSee('"@context":"https://schema.org"', false);
+        $this->assertStringNotContainsString('<?php', $html);
+
+        preg_match('/<script type="application\/ld\+json">\s*(.*?)\s*<\/script>/s', $html, $matches);
+        $this->assertNotEmpty($matches[1] ?? null);
+
+        $decoded = json_decode($matches[1], true);
+        $this->assertSame(JSON_ERROR_NONE, json_last_error());
+        $this->assertSame('https://schema.org', $decoded['@context']);
+        $this->assertSame('Person', $decoded['@type']);
+        $this->assertSame('Organization', $decoded['worksFor']['@type']);
+        $this->assertSame('Place', $decoded['homeLocation']['@type']);
+    }
+
     public function test_rss_lists_verified_writing(): void
     {
         $response = $this->get('/rss');
