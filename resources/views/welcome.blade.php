@@ -265,22 +265,9 @@
         </section>
     </main>
 
-    <footer class="border-t border-line">
-        <div class="mx-auto flex max-w-5xl flex-col gap-4 px-5 py-8 text-sm text-faint sm:flex-row sm:items-center sm:justify-between sm:px-8">
-            <p>&copy; {{ date('Y') }} Jason Torres.</p>
-            <ul class="flex flex-wrap gap-x-5 gap-y-2">
-                @foreach ($profile['also'] as $link)
-                    <li>
-                        <a
-                            href="{{ $link['href'] }}"
-                            class="rounded-sm text-faint outline-none hover:text-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-glow"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >{{ $link['label'] }}<span class="sr-only"> (opens in a new tab)</span></a>
-                    </li>
-                @endforeach
-            </ul>
-        </div>
-    </footer>
+    @include('partials.footer', [
+        'footerClass' => 'border-t border-line py-8 text-center',
+        'footerTextClass' => 'text-sm text-faint',
+    ])
 </body>
 </html>

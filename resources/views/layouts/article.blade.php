@@ -88,13 +88,7 @@
             @yield('content')
         </div>
 
-        @hasSection('footer')
-            @yield('footer')
-        @else
-            <div class="mt-24 pt-12 border-t border-gray-800 text-center">
-                <p class="text-gray-600 text-sm">Jason Torres &copy; {{ date('Y') }}. All rights reserved.</p>
-            </div>
-        @endif
+        @include('partials.footer')
     </article>
 </main>
 

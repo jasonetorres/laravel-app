@@ -86,14 +86,6 @@
     </div>
 @endsection
 
-@section('footer')
-    <div class="mt-24 border-t border-gray-800 pt-12 text-center">
-        <p class="text-sm text-gray-600">
-            Originally published on <a href="https://hashnode.com" class="hover:text-indigo-400">Hashnode</a> • {{ \Carbon\Carbon::parse($post['publishedAt'])->format('F j, Y') }}
-        </p>
-    </div>
-@endsection
-
 @push('scripts')
     <script>
         document.addEventListener("DOMContentLoaded", function() {

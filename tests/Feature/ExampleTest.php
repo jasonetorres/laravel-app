@@ -58,6 +58,9 @@ class ExampleTest extends TestCase
         $response->assertDontSee('https://www.jasontorres.com');
         $response->assertDontSee('beehiiv');
         $response->assertDontSee('Fraunces');
+        $response->assertSee('&copy; '.date('Y').' Jason Torres.', false);
+        $response->assertDontSee('Tech Commute');
+        $response->assertDontSee('All rights reserved');
     }
 
     public function test_rss_lists_verified_writing(): void
@@ -216,6 +219,8 @@ class ExampleTest extends TestCase
             $response->assertDontSee('ui-sans-serif', false);
             $response->assertDontSee('system-ui', false);
             $response->assertDontSee('Fraunces', false);
+            $response->assertSee('&copy; '.date('Y').' Jason Torres.', false);
+            $response->assertDontSee('All rights reserved', false);
         }
 
         foreach (['/aiblog', '/2025blog', '/fullcircle', '/santatracker', '/tutorial', '/flowercityai2026', '/aijsday2026'] as $route) {
