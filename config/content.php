@@ -409,4 +409,114 @@ return [
         ],
     ],
 
+    'portfolio' => [
+        'intro' => "I'm a Developer Advocate at JetBrains (WebStorm and JetBrains AI). Before that I led community and the ambassador program at Torc, and before tech I spent 15 years producing film and TV. So I build things, ship them in public, and make them watchable.",
+        'reach' => 'Most of my audience is on LinkedIn: 17.8K followers and 128.9K post impressions in a recent 7-day window. View counts as of Dec 4, 2026.',
+        'sections' => [
+            [
+                'id' => 'agents',
+                'nav' => 'AI agents',
+                'title' => 'Building with AI agents',
+                'items' => [
+                    [
+                        'title' => 'Find Santa, a voice agent kids can call',
+                        'tag' => 'Build',
+                        'links' => [
+                            ['label' => 'findsanta.app', 'href' => 'https://findsanta.app'],
+                            ['label' => 'Code', 'href' => 'https://github.com/jasonetorres/findsanta/tree/elevenagents-rebuild'],
+                            ['label' => 'Write-up', 'href' => '/santatracker'],
+                        ],
+                        'goal' => "Rebuild my holiday app, where kids track Santa's sleigh and call him, on a hosted voice agent platform (ElevenLabs Agents), and make it safe for children.",
+                        'did' => "Built it in React with a serverless token endpoint so the API key never reaches the browser. Client tools feed the agent live sleigh data so it can't make things up, and guardrails plus a custom \"no gift promises\" rule keep it kid-safe. A naughty-list flow watches the agent's turn-taking to hang up cleanly, which took three versions to get right.",
+                        'outcome' => 'A working agent, and a 3-minute demo video I wrote, shot and edited.',
+                    ],
+                    [
+                        'title' => 'Air Tips: AI agent workflows in under a minute',
+                        'tag' => 'Video series',
+                        'links' => [
+                            ['label' => '#1', 'href' => 'https://www.youtube.com/shorts/WRL8lZnw9tA'],
+                            ['label' => '#4', 'href' => 'https://www.youtube.com/shorts/-KxB_z5HEUY'],
+                            ['label' => '#5', 'href' => 'https://www.youtube.com/shorts/QRXAO4lzz0k'],
+                        ],
+                        'goal' => 'Show developers how to work with AI coding agents inside their IDE, one workflow per short.',
+                        'did' => 'Presented jumping to JetBrains Air with a shortcut, switching AI providers mid-session, and running agents in parallel.',
+                        'outcome' => '6.5K combined views in their first three weeks.',
+                    ],
+                ],
+            ],
+            [
+                'id' => 'code',
+                'nav' => 'Code',
+                'title' => 'Shipping open-source code',
+                'items' => [
+                    [
+                        'title' => 'Frame',
+                        'tag' => 'macOS app',
+                        'links' => [['label' => 'Site', 'href' => 'https://jasonetorres.github.io/frame']],
+                        'did' => 'A free native macOS recording app (camera, teleprompter, recording controls), in public beta. It ships an optional MCP server, so an AI agent can load scripts and shots into it.',
+                    ],
+                    [
+                        'title' => 'Candy Cane Snowfall',
+                        'tag' => 'IDE theme',
+                        'links' => [['label' => 'GitHub', 'href' => 'https://github.com/jasonetorres/candycanesnowfall']],
+                        'did' => 'An open-source JetBrains IDE theme plugin, submitted to the JetBrains Marketplace in December 2026.',
+                    ],
+                    [
+                        'title' => 'Flagsmith for JetBrains IDEs',
+                        'tag' => 'IDE plugin',
+                        'links' => [],
+                        'did' => 'A plugin built for the WeMakeDevs Flagsmith hackathon on self-hosted, open-source Flagsmith. It toggles and tests feature flags in real time without leaving the IDE.',
+                    ],
+                ],
+            ],
+            [
+                'id' => 'community',
+                'nav' => 'Community',
+                'title' => 'Growing a community',
+                'items' => [
+                    [
+                        'title' => 'JetBrains AI.js Day 2026, live broadcast',
+                        'tag' => 'Event',
+                        'links' => [
+                            ['label' => 'Watch', 'href' => 'https://www.youtube.com/watch?v=HF9044iI1XQ'],
+                            ['label' => 'Retro', 'href' => '/aijsday2026'],
+                        ],
+                        'goal' => 'A free, community-driven virtual event where developer-submitted questions set the agenda, with Kent C. Dodds, Danny Thompson, Marina Wyss and a five-partner panel (Chrome DevTools, Storybook, Figma, MUI, Callstack).',
+                        'did' => 'Hosted the three-hour show live from the JetBrains Amsterdam office and shaped the run of show, including recruiting a same-day replacement when a speaker fell ill.',
+                        'outcome' => '7,080 registrations (up 60% on 2025), 6.8K live viewers against a 1,500 target, 651 peak concurrent, 26:40 average view duration against a 20-minute target, and 11.5K YouTube views.',
+                    ],
+                    [
+                        'title' => 'Talks',
+                        'tag' => 'Speaking',
+                        'links' => [['label' => 'All talks', 'href' => '/#talks']],
+                        'did' => 'My recurring "Mister Torres" talk format has been on stage at Commit Your Code, All Things Open and AI.js Day.',
+                    ],
+                ],
+            ],
+            [
+                'id' => 'content',
+                'nav' => 'Content',
+                'title' => 'Content that drives adoption',
+                'items' => [
+                    [
+                        'title' => 'TypeScript 7 in WebStorm, a video thread on X',
+                        'tag' => 'Social video',
+                        'links' => [['label' => 'View on X', 'href' => 'https://x.com/TasonJorres/status/2075569404813971824']],
+                        'goal' => 'Catch the TypeScript 7 conversation the day it peaked and show developers how to get the faster compiler without migrating their project.',
+                        'did' => "Wrote and recorded a video thread replying to Theo's post, walking through the one WebStorm setting that runs TS7 for the IDE while the codebase stays on its own version.",
+                        'outcome' => '19.1K views, 49 likes and 11 reposts.',
+                    ],
+                    [
+                        'title' => "What's New in WebStorm 2026.3",
+                        'tag' => 'Launch video',
+                        'links' => [['label' => 'Watch', 'href' => 'https://www.youtube.com/watch?v=OL4GWogRDMc']],
+                        'goal' => 'Show frontend developers what changed in a release, including JetBrains Air in the IDE, in one watchable video.',
+                        'did' => 'Wrote, presented and edited it, with live demos of Figma Connect, Storybook Connect, Chrome DevTools Connect and framework improvements.',
+                        'outcome' => '12K views on the JetBrains channel in its first 4 weeks.',
+                    ],
+                ],
+            ],
+        ],
+    ],
+
 ];

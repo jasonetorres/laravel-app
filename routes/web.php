@@ -21,6 +21,13 @@ Route::get('/', function () {
 });
 
 // ---  STATIC ROUTES ---
+Route::get('/portfolio', function () {
+    return view('portfolio', [
+        'profile' => config('content.profile'),
+        'portfolio' => config('content.portfolio'),
+    ]);
+});
+
 Route::get('/tutorial', function () {
     return view('tutorial');
 });
