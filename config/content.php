@@ -466,6 +466,7 @@ return [
                         'tag' => 'IDE plugin',
                         'links' => [['label' => 'GitHub', 'href' => 'https://github.com/jasonetorres/flagsmith-webstorm']],
                         'did' => 'A plugin built for the WeMakeDevs Flagsmith hackathon on self-hosted, open-source Flagsmith. It toggles and tests feature flags in real time without leaving the IDE.',
+                        'outcome' => 'Won the WeMakeDevs Flagsmith hackathon, out of more than 8,000 sign-ups.',
                     ],
                 ],
             ],
