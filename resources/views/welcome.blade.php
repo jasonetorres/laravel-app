@@ -98,6 +98,7 @@
                     <a class="rounded-sm text-faint outline-none hover:text-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-glow" href="#talks">Talks</a>
                     <a class="rounded-sm text-faint outline-none hover:text-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-glow" href="#writing">Writing</a>
                     <a class="rounded-sm text-faint outline-none hover:text-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-glow" href="#videos">Videos</a>
+                    <a class="rounded-sm text-faint outline-none hover:text-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-glow" href="{{ url('/portfolio') }}">Portfolio</a>
                 </nav>
                 <button
                     id="theme-toggle"
